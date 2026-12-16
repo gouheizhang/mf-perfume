@@ -1,0 +1,1 @@
+print("Bleu de Fridge: Twist a strip of grapefruit peel over a mug of hot water. Add two torn mint leaves, a thin slice of ginger, and three cracked peppercorns. Steep for five minutes, then dip in a paper scent strip. It opens with citrus, settles into spice, and finishes with a discreet inquiry about the price of the yacht.")
